@@ -4,7 +4,13 @@ Remote MCP server, Agent Skill, and Cursor rule for [The UI Index](https://theui
 
 This repository holds the public client configuration, Agent Skill (`skills/the-ui-index/SKILL.md`), Cursor rule (`rules/the-ui-index.mdc`), and MCP Registry manifest (`server.json`) for the hosted read-only endpoint at `https://theuiindex.com/mcp`.
 
-Try a live JSON-RPC call in your browser without an account on [theuiindex.com/mcp](https://theuiindex.com/mcp), or test a page's values directly in the [live design checker](https://theuiindex.com/tools/design-check).
+Try a live JSON-RPC call in your browser without an account on [theuiindex.com/mcp](https://theuiindex.com/mcp?from=github), or paste your `:root` / Tailwind `@theme` CSS directly into the [live design checker](https://theuiindex.com/tools/design-check?from=github).
+
+## Same Prompt, Two Runs
+
+![Same SaaS pricing prompt checked by check_design against 787 live desktop pricing pages: Run A without MCP fails WCAG contrast at 2.4:1 with 84px hero and 14px body text; Run B with get_design_brief + check_design passes AAA at 7.2:1 with 52px hero, 16px body text, and plans above the fold](assets/cronlog-before-after-1600x900.png)
+
+*Measured live against **787 desktop pricing pages** via `get_design_brief` + `check_design`. Grounding catches WCAG contrast failures and out-of-range defaults before review; it reports what live websites ship, never a guaranteed conversion lift.*
 
 ## Quick Start
 
