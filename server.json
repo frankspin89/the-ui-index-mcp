@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.theuiindex/screens",
+  "title": "The UI Index",
+  "description": "What pages like yours contain, in what order and at what sizes, counted on live sites.",
+  "websiteUrl": "https://theuiindex.com/mcp",
+  "version": "1.5.0",
+  "icons": [
+    {
+      "src": "https://theuiindex.com/press-kit/the-ui-index-logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://theuiindex.com/press-kit/the-ui-index-logo-dark-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "dark"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://theuiindex.com/mcp"
+    }
+  ]
+}
