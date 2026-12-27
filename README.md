@@ -76,6 +76,16 @@ curl -fsSL https://theuiindex.com/design-context.md
 - `get_screen_tokens`: Measured tokens of a single screen (CSS variables, Tailwind v4, Figma DTCG JSON, or React).
 - `get_copy_patterns`: Counted UI copy wordings from live sites for any action or component.
 
+## Measured Benchmarks & Studies
+
+All MCP briefs and checks sit on open empirical datasets you can inspect in a browser:
+
+- [Website Colours, Dark Mode & Typography across 2,337 Live Sites](https://theuiindex.com/blog/website-colours-dark-mode-and-typography-across-2337-sites?from=github) — 92% light vs 8% dark, 44% blue vs 4% purple, 93% sans-serif.
+- [Desktop vs. Mobile Responsive CSS across 8 Page Types](https://theuiindex.com/blog/responsive-typography-and-spacing-desktop-vs-mobile-across-8-page-types?from=github) — hero headings drop 33–38% on mobile, body stays 16px, button radius barely shifts.
+- [Button & Link Microcopy across 3,396 Live Websites](https://theuiindex.com/blog/button-and-link-microcopy-across-3396-live-websites?from=github) — 54,390 distinct UI texts (`Pricing` 99%, `Careers` 82%, `Sign up` 79%, `Book a demo` 49% vs `Request a demo` 25%).
+- [Page Height & Element Density across 25 Page Types](https://theuiindex.com/blog/how-long-are-live-websites-page-height-across-25-page-types?from=github) — 17,575 screens from 6,973 px case studies down to 1,080 px login screens.
+- [What 240 Live Login & 190 Sign-Up Pages Actually Ship](https://theuiindex.com/blog/what-240-live-login-and-190-signup-pages-actually-ship?from=github) — measured controls, spacing, and desktop/mobile heights.
+
 ## Scope & Limits
 
 - Covers public desktop and mobile web pages only (no native iOS/Android apps, no behind-login dashboards, no bank login pages).
